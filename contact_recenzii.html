@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Recenzii | Tank History</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="brand">
+            <img src="image/logo.png" alt="Logo Tank History" class="site-logo">
+            <div class="brand-titles">
+                <h1>Tank History — Enciclopedia Blindatelor</h1>
+                <p>Recenzii și informații de contact</p>
+            </div>
+        </div>
+        <nav aria-label="Navigație principală">
+            <ul>
+                <li><a href="Index.html">1. Selecție Tancuri</a></li>
+                <li><a href="despre_site.html">2. Despre Site</a></li>
+                <li><a href="contact_recenzii.html" class="active">3. Contact &amp; Recenzii</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Informații de contact ale autorului</h2>
+            <p class="lead">
+                Pentru întrebări, propuneri de extindere a enciclopediei cu noi modele de blindate sau observații tehnice, mă poți contacta folosind datele de mai jos:
+            </p>
+            <div class="spec-box">
+                <table class="specs-table">
+                    <tr>
+                        <th>Proiect</th>
+                        <td>Tank History — Enciclopedia Blindatelor (21 slide-uri)</td>
+                    </tr>
+                    <tr>
+                        <th>Autor / Administrator</th>
+                        <td>Gradinaru Daniel</td>
+                    </tr>
+                    <tr>
+                        <th>Locație</th>
+                        <td>Chișinău, Republica Moldova</td>
+                    </tr>
+                    <tr>
+                        <th>Email de contact</th>
+                        <td>contact@tankhistory-enciclopedie.md</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Recenzii și opinii ale vizitatorilor</h2>
+            <p>Alege modelul tău favorit din cele 18 prezentate și lasă o recenzie despre structura și informațiile din enciclopedie:</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formular de Recenzie și Opinie</legend>
+
+                    <label for="nume">Nume și Prenume:</label>
+                    <input type="text" id="nume" name="nume" placeholder="Ex: Popescu Ion" required>
+
+                    <label for="email">Adresă de Email:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplu@mail.com" required>
+
+                    <label for="tanc">Modelul favorit din enciclopedie:</label>
+                    <select id="tanc" name="tanc">
+                        <optgroup label="Perioada FWW">
+                            <option value="bt5">BT-5</option>
+                            <option value="bt7">BT-7</option>
+                            <option value="t26">T-26</option>
+                            <option value="t28">T-28</option>
+                            <option value="su5_1">SU-5-1</option>
+                            <option value="su76m">SU-76M</option>
+                        </optgroup>
+                        <optgroup label="Perioada SWW">
+                            <option value="t34_41">T-34 (an '41)</option>
+                            <option value="t34_85">T-34-85</option>
+                            <option value="kv1">KV-1</option>
+                            <option value="kv2">KV-2</option>
+                            <option value="is1">IS-1</option>
+                            <option value="is3">IS-3</option>
+                        </optgroup>
+                        <optgroup label="Perioada Contemporană">
+                            <option value="t90m" selected>T-90M</option>
+                            <option value="t80bvm">T-80BVM</option>
+                            <option value="t72b3a">T-72B3A</option>
+                            <option value="t14_armata">T-14 Armata</option>
+                            <option value="bmpt">BMPT</option>
+                            <option value="2s25m_sprut">2S25M Sprut</option>
+                        </optgroup>
+                    </select>
+
+                    <span class="field-label">Evaluarea enciclopediei:</span>
+                    <div class="radio-group">
+                        <input type="radio" id="nota5" name="nota" value="5" checked>
+                        <label for="nota5">5 / 5 — Excelent</label>
+                        <input type="radio" id="nota4" name="nota" value="4">
+                        <label for="nota4">4 / 5 — Foarte bun</label>
+                        <input type="radio" id="nota3" name="nota" value="3">
+                        <label for="nota3">3 / 5 — Bun</label>
+                    </div>
+
+                    <label for="recenzie">Recenzia sau sugestiile tale:</label>
+                    <textarea id="recenzie" name="recenzie" rows="5" placeholder="Scrie opinia ta despre vehiculele și conflictele prezentate..."></textarea>
+
+                    <input type="submit" value="Trimite Recenzia">
+                    <input type="reset" value="Resetează">
+                </fieldset>
+            </form>
+            <div class="slide-nav-bar">
+                <a class="nav-btn" href="Index.html">&larr; Înapoi la Selecție Tancuri</a>
+                <a class="nav-btn" href="despre_site.html">Mergi la Despre Site &rarr;</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <span>&copy; 2026 Tank History — Enciclopedia Blindatelor (21 slide-uri: 3 principale + 18 vehicule)</span>
+        <span>Pagina principală — Contact & Recenzii</span>
+    </footer>
+</div>
+</body>
+</html>
